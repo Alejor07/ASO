@@ -10,7 +10,7 @@
 
 **Tabla del ejercicio 5**
 
-| Columna 1 | Columna 2 |
+| Comando | Comprobación |
 | :--- | :--- |
 | whoami | ![Whoami](Img/Foto6.png) |
 | whoami /groups | ![Whoami groups](Img/Foto7.png) |
