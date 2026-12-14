@@ -12,4 +12,7 @@
 
 | Columna 1 | Columna 2 |
 | :--- | :--- |
-| Fila 1 | Fila 2 |
+| whoami | ![Whoami](img/Foto6.png) |
+| whoami /groups | ![Whoami groups](img/Foto7.png) |
+| echo $env:LOGONSERVER | ![LOGONSERVER](img/Foto8.png) | 
+| nltest /dsgetdc:xxx.internal | ![nltest](img/Foto9.png) |
