@@ -6,4 +6,3 @@
 | `mlopez` | Crea un archivo en `\\SRV-XXX-DC01\Materiales-XXX` | ![Crear archivo permitido](Img/4.png) |
 | `igil` | Abre ese archivo e intenta crear otro | ![Lectura permitida escritura denegada](Img/5.png) |
 | `pruiz` | Iniciar sesión | ![Inicio de sesión cuenta deshabilitada](Img/6.png) |
-```[cite: 4]
